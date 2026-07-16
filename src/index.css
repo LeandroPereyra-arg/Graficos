@@ -1,0 +1,39 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contenedorgrafico{
+  width: 950px;
+  height: 450px;
+margin: 50px auto;
+display:flex;
+justify-content: space-between;
+margin: 50px auto;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+padding: 20px;
+}
+.contenedorbarra{
+  width: 50%;
+height:100%;
+margin-left: 10px;
+}
+.contenedortorta{
+  width: 50%;
+height:100%;
+margin-left: 10px;  
+ }
